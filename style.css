@@ -1,0 +1,199 @@
+
+:root {
+    --gold: #b99a63;
+    --cream: #f8f4eb;
+    --dark: #514638;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Poppins', sans-serif;
+    color: var(--dark);
+
+    /* GANTI URL BACKGROUND DI SINI */
+    background:
+        linear-gradient(
+            rgba(25,20,15,.40),
+            rgba(25,20,15,.55)
+        ),
+        url("https://images.unsplash.com/photo-1519741497674-611481863552?w=1600")
+        center / cover fixed no-repeat;
+}
+
+.cover {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 25px;
+}
+
+.cover-box {
+    width: 100%;
+    max-width: 430px;
+    padding: 60px 25px;
+    text-align: center;
+
+    background: rgba(255,255,255,.92);
+    border: 1px solid #d5bd91;
+    border-radius: 200px 200px 15px 15px;
+    box-shadow: 0 10px 40px #0004;
+
+    animation: fadeIn 1.5s ease;
+}
+
+.subtitle {
+    font-size: 11px;
+    letter-spacing: 5px;
+    color: var(--gold);
+}
+
+.cover-box h1 {
+    font-family: 'Great Vibes', cursive;
+    font-size: 55px;
+    font-weight: normal;
+    color: var(--gold);
+    margin: 30px 0;
+}
+
+.cover-box h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 23px;
+    font-weight: normal;
+}
+
+button {
+    border: none;
+    background: var(--gold);
+    color: white;
+    padding: 13px 28px;
+    border-radius: 30px;
+    font-family: inherit;
+    cursor: pointer;
+    transition: .3s;
+}
+
+button:hover {
+    background: #947546;
+    transform: scale(1.04);
+}
+
+#invitation {
+    display: none;
+}
+
+section {
+    padding: 65px 20px;
+}
+
+.card {
+    max-width: 600px;
+    margin: auto;
+    padding: 40px 25px;
+    background: rgba(255,255,255,.94);
+    border: 1px solid rgba(185,154,99,.5);
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0 8px 30px #0002;
+}
+
+.section-title {
+    font-family: 'Great Vibes', cursive;
+    font-size: 43px;
+    color: var(--gold);
+}
+
+.names {
+    font-family: 'Great Vibes', cursive;
+    font-size: 53px;
+    color: var(--gold);
+    margin: 20px 0;
+}
+
+.ampersand {
+    font-family: 'Playfair Display', serif;
+    font-size: 30px;
+    color: var(--gold);
+}
+
+p {
+    font-size: 13px;
+    line-height: 2;
+}
+
+.divider {
+    width: 70px;
+    height: 1px;
+    background: var(--gold);
+    margin: 25px auto;
+}
+
+.date {
+    font-family: 'Playfair Display', serif;
+    font-size: 27px;
+    color: var(--gold);
+    margin: 10px;
+}
+
+.map-button {
+    display: inline-block;
+    padding: 12px 25px;
+    margin-top: 15px;
+    background: var(--gold);
+    color: white;
+    text-decoration: none;
+    border-radius: 30px;
+    font-size: 12px;
+}
+
+footer {
+    text-align: center;
+    padding: 35px 15px;
+    color: white;
+    background: rgba(0,0,0,.35);
+    font-size: 12px;
+}
+
+.music-button {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    font-size: 20px;
+    display: none;
+    z-index: 100;
+}
+
+.music-button.playing {
+    animation: rotate 4s linear infinite;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes rotate {
+    from { transform: rotate(0deg); }
+    to { transform: rotate(360deg); }
+}
+
+@media(max-width:480px) {
+    .cover-box h1 { font-size: 45px; }
+    .names { font-size: 43px; }
+    .card { padding: 35px 18px; }
+    section { padding: 35px 15px; }
+}

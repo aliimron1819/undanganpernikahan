@@ -1,0 +1,139 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Wedding Ali & Ariska</title>
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display:wght@400;500;600&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- COVER -->
+    <div class="cover" id="cover">
+        <div class="cover-box">
+
+            <div class="subtitle">THE WEDDING OF</div>
+
+            <h1>Wedding Invitation</h1>
+
+            <p>Dengan memohon rahmat dan ridho Allah SWT</p>
+
+            <h2>M. Ali Imron</h2>
+            <div class="ampersand">&</div>
+            <h2>Tri Ariska Wulandari</h2>
+
+            <div class="divider"></div>
+
+            <p>Jumat – Sabtu<br>18 – 19 Desember 2026</p>
+
+            <button onclick="openInvitation()">
+                ✉ Buka Undangan
+            </button>
+
+        </div>
+    </div>
+
+    <!-- ISI UNDANGAN -->
+    <main id="invitation">
+
+        <section>
+            <div class="card">
+                <h2 class="section-title">Assalamu'alaikum</h2>
+
+                <p>
+                    Dengan memohon rahmat dan ridho Allah SWT,
+                    kami bermaksud mengundang Bapak/Ibu/Saudara/i
+                    untuk menghadiri acara pernikahan kami.
+                </p>
+
+                <div class="divider"></div>
+
+                <div class="names">M. Ali Imron</div>
+                <div class="ampersand">&</div>
+                <div class="names">Tri Ariska Wulandari</div>
+
+                <p>
+                    Merupakan suatu kehormatan dan kebahagiaan
+                    bagi kami apabila Bapak/Ibu/Saudara/i
+                    berkenan hadir dan memberikan doa restu.
+                </p>
+            </div>
+        </section>
+
+        <section>
+            <div class="card">
+                <h2 class="section-title">Waktu Acara</h2>
+
+                <p>Jumat – Sabtu</p>
+                <div class="date">18 – 19</div>
+                <div class="date">Desember 2026</div>
+
+                <div class="divider"></div>
+
+                <p><b>Waktu Pelaksanaan</b></p>
+                <p>Siang – Malam</p>
+            </div>
+        </section>
+
+        <section>
+            <div class="card">
+                <h2 class="section-title">Lokasi Acara</h2>
+
+                <p>
+                    Dsn. Sidonganti RT. 10, RW. 03<br>
+                    Ds. Woro, Kec. Kepohbaru<br>
+                    Bojonegoro, Jawa Timur
+                </p>
+
+                <a class="map-button"
+                   href="https://www.google.com/maps/search/?api=1&query=Sidonganti+Woro+Kepohbaru+Bojonegoro"
+                   target="_blank">
+                    📍 Lihat Lokasi
+                </a>
+            </div>
+        </section>
+
+        <section>
+            <div class="card">
+                <h2 class="section-title">Doa & Harapan</h2>
+
+                <p>
+                    Merupakan kebahagiaan bagi kami apabila
+                    Bapak/Ibu/Saudara/i berkenan hadir
+                    dan memberikan doa restu.
+                </p>
+
+                <div class="divider"></div>
+
+                <p>Wassalamu'alaikum Warahmatullahi Wabarakatuh</p>
+
+                <div class="names">Ali & Ariska</div>
+            </div>
+        </section>
+
+        <footer>
+            Terima kasih atas doa dan kehadirannya.
+            <br><br>
+            © 2026 Ali & Ariska Wedding
+        </footer>
+
+    </main>
+
+    <!-- MUSIK LATAR -->
+    <audio id="bgMusic" loop preload="auto">
+        <source src="https://videotourl.com/audio/1795704584936-238b72aa-05ec-451f-a3f1-c9a45a5f8663.mp3" type="audio/mpeg">
+    </audio>
+
+    <button class="music-button" id="musicBtn" onclick="toggleMusic()">♪</button>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
